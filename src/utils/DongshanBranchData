@@ -1,0 +1,296 @@
+/**
+ * 东山支行网点与客户经理虚拟数据
+ */
+
+// 东山支行网点数据
+export const outlets = [
+  { id: 'ds01', name: '东山支行营业室', manager: '陈志强', keyCustomers: 48, aumGrowth: 15.3, performanceIndex: 94, targetCompletion: 92 },
+  { id: 'ds02', name: '东山庙前直街支行', manager: '李雯雯', keyCustomers: 39, aumGrowth: 12.1, performanceIndex: 87, targetCompletion: 85 },
+  { id: 'ds03', name: '东山农林下路支行', manager: '王建国', keyCustomers: 42, aumGrowth: 13.8, performanceIndex: 89, targetCompletion: 88 },
+  { id: 'ds04', name: '东山署前路支行', manager: '张丽华', keyCustomers: 35, aumGrowth: 10.2, performanceIndex: 82, targetCompletion: 79 },
+  { id: 'ds05', name: '东山龟岗大道支行', manager: '刘明辉', keyCustomers: 45, aumGrowth: 14.5, performanceIndex: 91, targetCompletion: 90 },
+  { id: 'ds06', name: '东山五羊新城支行', manager: '赵琳娜', keyCustomers: 52, aumGrowth: 17.8, performanceIndex: 96, targetCompletion: 95 },
+  { id: 'ds07', name: '东山中山二路支行', manager: '钱俊杰', keyCustomers: 37, aumGrowth: 9.6, performanceIndex: 79, targetCompletion: 76 },
+  { id: 'ds08', name: '东山达道路支行', manager: '孙艺萍', keyCustomers: 41, aumGrowth: 12.9, performanceIndex: 85, targetCompletion: 83 },
+  { id: 'ds09', name: '东山共和西路支行', manager: '周建华', keyCustomers: 33, aumGrowth: 8.4, performanceIndex: 76, targetCompletion: 73 },
+  { id: 'ds10', name: '东山寺右南路支行', manager: '吴婷婷', keyCustomers: 38, aumGrowth: 11.7, performanceIndex: 83, targetCompletion: 80 },
+  { id: 'ds11', name: '东山新河浦支行', manager: '郑阳阳', keyCustomers: 29, aumGrowth: 7.2, performanceIndex: 72, targetCompletion: 68 }
+];
+
+// 客户经理数据 (15位客户经理虚拟数据)
+export const managers = [
+  // 东山支行营业室 (3位客户经理)
+  { 
+    id: 'mgr01', 
+    name: '王明', 
+    outletId: 'ds01', 
+    keyCustomers: 18, 
+    newCustomers: 7, 
+    productSales: 48, 
+    aum: 15800, 
+    growth: 16.2, 
+    performanceIndex: 92,
+    targetCompletion: 94
+  },
+  { 
+    id: 'mgr02', 
+    name: '李红', 
+    outletId: 'ds01', 
+    keyCustomers: 16, 
+    newCustomers: 5, 
+    productSales: 42, 
+    aum: 14200, 
+    growth: 13.8, 
+    performanceIndex: 88,
+    targetCompletion: 90
+  },
+  { 
+    id: 'mgr03', 
+    name: '张伟', 
+    outletId: 'ds01', 
+    keyCustomers: 14, 
+    newCustomers: 4, 
+    productSales: 38, 
+    aum: 13500, 
+    growth: 12.5, 
+    performanceIndex: 86,
+    targetCompletion: 87
+  },
+  
+  // 东山五羊新城支行 (2位客户经理)
+  { 
+    id: 'mgr04', 
+    name: '刘芳', 
+    outletId: 'ds06', 
+    keyCustomers: 28, 
+    newCustomers: 9, 
+    productSales: 56, 
+    aum: 17600, 
+    growth: 18.4, 
+    performanceIndex: 95,
+    targetCompletion: 97
+  },
+  { 
+    id: 'mgr05', 
+    name: '陈强', 
+    outletId: 'ds06', 
+    keyCustomers: 24, 
+    newCustomers: 8, 
+    productSales: 52, 
+    aum: 16800, 
+    growth: 17.2, 
+    performanceIndex: 93,
+    targetCompletion: 94
+  },
+  
+  // 东山龟岗大道支行 (2位客户经理)
+  { 
+    id: 'mgr06', 
+    name: '赵丽', 
+    outletId: 'ds05', 
+    keyCustomers: 23, 
+    newCustomers: 6, 
+    productSales: 47, 
+    aum: 15200, 
+    growth: 15.1, 
+    performanceIndex: 90,
+    targetCompletion: 92
+  },
+  { 
+    id: 'mgr07', 
+    name: '钱磊', 
+    outletId: 'ds05', 
+    keyCustomers: 22, 
+    newCustomers: 5, 
+    productSales: 45, 
+    aum: 14800, 
+    growth: 13.9, 
+    performanceIndex: 89,
+    targetCompletion: 88
+  },
+  
+  // 东山农林下路支行 (2位客户经理)
+  { 
+    id: 'mgr08', 
+    name: '孙慧', 
+    outletId: 'ds03', 
+    keyCustomers: 22, 
+    newCustomers: 6, 
+    productSales: 43, 
+    aum: 14500, 
+    growth: 14.2, 
+    performanceIndex: 88,
+    targetCompletion: 89
+  },
+  { 
+    id: 'mgr09', 
+    name: '周鹏', 
+    outletId: 'ds03', 
+    keyCustomers: 20, 
+    newCustomers: 5, 
+    productSales: 41, 
+    aum: 13800, 
+    growth: 13.4, 
+    performanceIndex: 86,
+    targetCompletion: 87
+  },
+  
+  // 其他网点各1位客户经理
+  { 
+    id: 'mgr10', 
+    name: '吴婷', 
+    outletId: 'ds02', 
+    keyCustomers: 39, 
+    newCustomers: 7, 
+    productSales: 44, 
+    aum: 14100, 
+    growth: 12.1, 
+    performanceIndex: 87,
+    targetCompletion: 85
+  },
+  { 
+    id: 'mgr11', 
+    name: '郑阳', 
+    outletId: 'ds04', 
+    keyCustomers: 35, 
+    newCustomers: 5, 
+    productSales: 38, 
+    aum: 12800, 
+    growth: 10.2, 
+    performanceIndex: 82,
+    targetCompletion: 79
+  },
+  { 
+    id: 'mgr12', 
+    name: '冯洁', 
+    outletId: 'ds07', 
+    keyCustomers: 37, 
+    newCustomers: 6, 
+    productSales: 36, 
+    aum: 12200, 
+    growth: 9.6, 
+    performanceIndex: 79,
+    targetCompletion: 76
+  },
+  { 
+    id: 'mgr13', 
+    name: '蒋辉', 
+    outletId: 'ds08', 
+    keyCustomers: 41, 
+    newCustomers: 7, 
+    productSales: 42, 
+    aum: 13500, 
+    growth: 12.9, 
+    performanceIndex: 85,
+    targetCompletion: 83
+  },
+  { 
+    id: 'mgr14', 
+    name: '韩梅', 
+    outletId: 'ds10', 
+    keyCustomers: 38, 
+    newCustomers: 6, 
+    productSales: 39, 
+    aum: 13200, 
+    growth: 11.7, 
+    performanceIndex: 83,
+    targetCompletion: 80
+  },
+  { 
+    id: 'mgr15', 
+    name: '杨帆', 
+    outletId: 'ds09', 
+    keyCustomers: 33, 
+    newCustomers: 5, 
+    productSales: 34, 
+    aum: 11800, 
+    growth: 8.4, 
+    performanceIndex: 76,
+    targetCompletion: 73
+  }
+];
+
+// 网点性能因子 - 用于生成图表数据差异
+export const outletsPerformanceFactors = {
+  selectionProduct: {
+    ds01: 2.3, // 东山支行营业室 - 私银遴选产品表现非常好
+    ds02: 1.2,
+    ds03: 1.4,
+    ds04: 0.9,
+    ds05: 1.7,
+    ds06: 2.1, // 五羊新城支行 - 私银遴选产品表现好
+    ds07: 0.8,
+    ds08: 1.5,
+    ds09: 0.7,
+    ds10: 1.1,
+    ds11: 0.6
+  },
+  wealthProduct: {
+    ds01: 1.8, // 东山支行营业室 - 私银理财产品也不错
+    ds02: 1.5,
+    ds03: 1.2,
+    ds04: 1.0,
+    ds05: 2.4, // 龟岗大道支行 - 私银理财产品表现非常好
+    ds06: 1.6,
+    ds07: 0.9,
+    ds08: 1.9, // 达道路支行 - 私银理财产品表现好
+    ds09: 0.8,
+    ds10: 1.2,
+    ds11: 0.7
+  }
+};
+
+// 获取指定网点下的客户经理
+export function getManagersByOutlet(outletId) {
+  return managers.filter(manager => manager.outletId === outletId);
+}
+
+// 获取网点名称
+export function getOutletName(outletId) {
+  const outlet = outlets.find(o => o.id === outletId);
+  return outlet ? outlet.name : '';
+}
+
+// 格式化数字 (添加千位分隔符)
+export function formatNumber(num) {
+  return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+}
+
+// 降级客户数据生成函数
+export function generateDowngradeData(period, outletId = null) {
+  const baseValue = 
+    period === '1month' ? 2 : 
+    period === '3month' ? 5 : 
+    period === '6month' ? 8 : 
+    period === '12month' ? 12 : 15;
+  
+  const filteredOutlets = outletId ? outlets.filter(o => o.id === outletId) : outlets;
+  
+  return filteredOutlets.map(outlet => {
+    // 降级客户数与网点绩效负相关 (高绩效网点降级客户少)
+    const adjustFactor = (100 - outlet.performanceIndex) / 40;
+    return {
+      name: outlet.name,
+      value: Math.floor(baseValue * (0.5 + Math.random() * 0.8) * adjustFactor)
+    };
+  }).sort((a, b) => b.value - a.value);
+}
+
+// 私银产品销量数据生成函数
+export function generateProductSalesData(period, productType, outletId = null) {
+  const baseValue = 
+    period === 'day' ? (productType === 'selection' ? 5 : 8) : 
+    period === 'month' ? (productType === 'selection' ? 35 : 45) : 
+    (productType === 'selection' ? 240 : 320);
+  
+  const filteredOutlets = outletId ? outlets.filter(o => o.id === outletId) : outlets;
+  const factorKey = productType === 'selection' ? 'selectionProduct' : 'wealthProduct';
+  
+  return filteredOutlets.map(outlet => {
+    const factor = outletsPerformanceFactors[factorKey][outlet.id] || 1;
+    return {
+      name: outlet.name,
+      value: Math.floor((Math.random() * 0.5 + 0.7) * baseValue * factor)
+    };
+  }).sort((a, b) => b.value - a.value);
+}
